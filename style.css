@@ -1,0 +1,56 @@
+body {
+    background-color: lightpink !important;
+}
+
+
+img {
+    width: 190px;
+    height: 200px;
+    } 
+
+    .your-class {
+        font-weight: normal;
+    }
+  
+  h1{
+    text-align: center;
+  }
+
+  h2{
+    color:rebeccapurple;
+    text-align: center;
+  }
+
+  h3{
+    color: rebeccapurple;
+    text-align: center;
+  }
+
+  h4{
+    color: rebeccapurple;
+    text-align: center;
+  }
+
+.layout {
+  width: 100%;
+
+  display: flex;
+  gap: 16px;
+}
+
+.grow1 { 
+    flex-grow: 1; 
+    width: 15%;
+}
+
+
+/*.cookie{
+    margin-left:545px;
+}
+
+.brownie{
+    margin-left: 1150px;
+    margin-top: -600px;
+}*/
+
+
